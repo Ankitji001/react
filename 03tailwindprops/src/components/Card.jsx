@@ -4,7 +4,7 @@ function Card({username, btntext="click kr be"}) {
     console.log(username);
     
   return (
-         <div className="relative max-w-lg p-8 border border-gray-100 bg-black shadow-xl rounded-xl">
+         <div className="relative max-w-lg p-8 border  border-gray-100 bg-black shadow-xl rounded-xl">
       <span className="absolute right-4 top-4 rounded-full px-3 py-1.5 bg-green-100 text-green-600 font-medium text-xs">
         4.3
       </span>
